@@ -9,7 +9,7 @@ It's possible to automatically launch the Xenon server when logging on!
 
 3. Drag and drop your `xenon-client.exe` into the resulting folder!
 
-![windows startup](res/windows-startup.png)
+![](https://i.imgur.com/3tQB3iA.png)
 
 ## macOS
 
@@ -18,7 +18,7 @@ It's possible to automatically launch the Xenon server when logging on!
 3. Go to "Login Items" under your user
 4. Drop the Xenon app into the list
 
-![macOS startup](res/macos-startup.gif)
+![](https://i.imgur.com/8MDyHzy.gif)
 
 ## Linux
 
