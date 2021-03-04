@@ -12,4 +12,4 @@ This will bring up your camera, which you should use to scan the QR Code. If suc
 
 ![](https://i.imgur.com/5ZpPGjU.png)
 
-However, this may not always succeed automatically, due to the variety of network and computer setups people have, but this is fine, this is not the only way to pair. If so, try the advice given in the [Troubleshooting](troubleshooting) page.
+However, this may not always succeed automatically, due to the variety of network and computer setups people have, but this is fine, this is not the only way to pair. If so, try the advice given in the [Troubleshooting](Troubleshooting) page.
