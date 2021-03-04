@@ -25,7 +25,7 @@ If nothing can get your device to automatically pair with your computer, do not 
  3. Now, send the contents of your clipboard to your PC somehow - emailing it to yourself, sending it somewhere private on Discord (like a bot's DM), or perhaps using [Boardy](https://chariz.com/buy/boardy).
  4. Select "Open Config Folder" from the client's system tray menu, and open the `config.toml` in the opened folder using a text editor.
 
-![config.toml](res/config-toml.png)
+![](https://i.imgur.com/7FqjTQf.png)
 
  5. Replace the entire `[connection]` section with the section that the preferences copied to your clipboard. This should have the same format - but with your phone's local IP, hostname, and public key.
  6. Save your changes  to `config.toml`.
@@ -41,11 +41,11 @@ The Xenon client logs to a file called `xenon-client.log` by defualt. It is quit
 
 You need to open the Tray Icon and click "View Log"
 
-![View Log](res/view-log.png)
+![](https://i.imgur.com/Nd3Rtyb.png)
 
 This should open a log file using a text editor, allowing you to see what Xenon did and how it may have errored!
 
-![The log file](res/xenon-log.png)
+![](https://i.imgur.com/CJ66sHw.png)
 
 ## General -  Enabling debug logs in the Xenon client
 
@@ -53,11 +53,11 @@ By enabling debug logs, you can see what it is doing in more detail!
 
 First, you must select "Open Config" from the client's system tray menu, or if that does not work, "Open Config Folder" from the system tray menu.
 
-![Opening the config](res/open-config.png)
+![](https://i.imgur.com/YJx3XuK.png)
 
 "Open Config" works if your computer can open .toml files, otherwise you will need to go to the folder and open `config.toml` in a text editor.
 
-![config.toml](res/config-toml.png)
+![](https://i.imgur.com/E196A7V.png)
 
 You want to change `log-level` from `info` to `debug`. Ensure that `debug` is still inside quotations, like so:
 
