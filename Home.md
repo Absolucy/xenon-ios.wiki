@@ -1,1 +1,22 @@
-Welcome to the xenon-docs wiki!
+<!--ts-->
+   * [Client Downloads](#client-downloads)
+   * [Pairing](#pairing)
+   * [How do I access my files?](#wait-how-do-i-access-my-files)
+   * [Launching Xenon on startup](#launching-xenon-on-startup)
+     * [Windows](#windows)
+     * [macOS](#macos)
+     * [Linux](#linux)
+   * [Mounts](#mounts)
+     * [Folder Path](#folder-path)
+     * [Preset](#preset)
+     * [iCloud Bundle](#icloud-bundle)
+     * [App Bundle](#app-bundle)
+   * [Troubleshooting](#debugging)
+     * [Pairing - Ensure your device and computer are on the same network](#pairing---ensure-your-device-and-computer-are-on-the-same-network)
+     * [Pairing - Disable Windows Firewall](#pairing---disable-windows-firewall)
+     * [Pairing - If all else fails...](#pairing---if-all-else-fails)
+     * [General - Viewing the logs](#general---viewing-the-logs)
+     * [General - Enabling debug logs in the Xenon client](#general---enabling-debug-logs-in-the-xenon-client)
+<!--te-->
+
+# [Client Downloads](https://github.com/aspenluxxxy/xenon-docs/releases/latest)
